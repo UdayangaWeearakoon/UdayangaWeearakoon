@@ -33,6 +33,9 @@
 
 ### 📊 GitHub stats
 <p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=UdayangaWeearakoon&show_icons=true&hide_border=true" alt="GitHub stats"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UdayangaWeearakoon&layout=compact&hide_border=true" alt="Top languages"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=UdayangaWeearakoon&theme=default" alt="GitHub stats"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=UdayangaWeearakoon&theme=default" alt="Top languages"/>
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=UdayangaWeearakoon&hide_border=true" alt="GitHub streak"/>
 </p>
