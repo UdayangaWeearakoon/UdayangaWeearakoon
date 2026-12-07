@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200" font-family="'Segoe UI', Ubuntu, sans-serif">
   <rect x="1" y="1" width="358" height="198" rx="6" fill="#0d1117" stroke="#30363d"/>
   <text x="25" y="35" fill="#58a6ff" font-size="18" font-weight="600">Commits</text>
-  <text x="25" y="92" fill="#c9d1d9" font-size="44" font-weight="700">505</text>
+  <text x="25" y="92" fill="#c9d1d9" font-size="44" font-weight="700">504</text>
   <text x="25" y="115" fill="#8b949e" font-size="12">Total commits, public and private repos</text>
-  <text x="25" y="152" fill="#8b949e" font-size="12">Public commits</text><text x="175" y="152" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">306</text><text x="25" y="177" fill="#8b949e" font-size="12">Private contributions</text><text x="175" y="177" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">199</text><text x="190" y="152" fill="#8b949e" font-size="12">Pull requests</text><text x="340" y="152" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">28</text><text x="190" y="177" fill="#8b949e" font-size="12">Commits this year</text><text x="340" y="177" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">446</text>
+  <text x="25" y="152" fill="#8b949e" font-size="12">Public commits</text><text x="175" y="152" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">305</text><text x="25" y="177" fill="#8b949e" font-size="12">Private contributions</text><text x="175" y="177" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">199</text><text x="190" y="152" fill="#8b949e" font-size="12">Pull requests</text><text x="340" y="152" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">28</text><text x="190" y="177" fill="#8b949e" font-size="12">Commits this year</text><text x="340" y="177" fill="#c9d1d9" font-size="12" font-weight="600" text-anchor="end">445</text>
 </svg>
